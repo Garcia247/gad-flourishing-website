@@ -34,6 +34,12 @@ const SESSION = {
 
   const s = SESSION;
   if (s.day) all("[data-when]").forEach((e) => { e.textContent = `Live online every ${s.day}` + (s.time ? `, ${s.time}` : ""); });
+  /* First session: Thursday 7 January 2027, 8:00 PM in Nigeria. Afterwards this shows the next Thursday. */
+  const FIRST = Date.UTC(2027, 0, 7, 19), WEEK = 6048e5, passed = Date.now() - FIRST - 9e6;
+  const next = new Date(FIRST + (passed > 0 ? Math.ceil(passed / WEEK) * WEEK : 0));
+  const label = passed > 0 ? "Next session" : "First session";
+  const date = next.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Africa/Lagos" });
+  all("[data-next]").forEach((e) => { e.textContent = `${label}: ${date}`; });
   if (s.topic) all("[data-topic]").forEach((e) => { e.textContent = s.topic; });
   if (s.register) {
     all("[data-register]").forEach((e) => { e.href = s.register; });
