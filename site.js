@@ -1,11 +1,11 @@
 "use strict";
 /* ---------- Edit this part before each live session ----------
-   Leave a value as "" and the page simply says "Live online every week". */
+   Leave a value as "" to hide it. */
 const SESSION = {
-  day: "",        // "Thursday" or "Tuesday"
+  day: "Thursday",        // "Thursday" or "Tuesday"
   time: "",       // for example "7:00 PM WAT"
   topic: "",      // this week's title, if it is not the one already on the page
-  register: "",   // registration form link
+  register: "https://theflourishing.com.ng/live?utm_source=gadflourishing.com&utm_medium=website#register",   // registration form link
   watch: ""       // YouTube live link, once it is ready
 };
 /* ------------------------------------------------------------- */
