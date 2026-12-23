@@ -3,7 +3,7 @@
    Leave a value as "" to hide it. */
 const SESSION = {
   day: "Thursday",        // "Thursday" or "Tuesday"
-  time: "",       // for example "7:00 PM WAT"
+  time: "8:00 PM Nigerian time",       // for example "7:00 PM WAT"
   topic: "",      // this week's title, if it is not the one already on the page
   register: "https://theflourishing.com.ng/live?utm_source=gadflourishing.com&utm_medium=website#register",   // registration form link
   watch: ""       // YouTube live link, once it is ready
